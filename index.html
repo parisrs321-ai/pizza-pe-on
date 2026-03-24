@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pizzería El Peñón</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  body { font-family: 'Open Sans', sans-serif; }
+  h1,h2,h3 { font-family: 'Montserrat', sans-serif; }
+</style>
+
+</head>
+
+<body class="bg-[#fffaf5] text-gray-900">
+
+<!-- HERO -->
+<section class="relative">
+  <img src="hero-pizza.jpg" class="w-full h-[70vh] object-cover">
+  <div class="absolute inset-0 bg-black/50 flex flex-col justify-center items-center text-center px-4">
+    <h1 class="text-white text-3xl md:text-5xl font-bold mb-4">
+      ¡El sabor original de Cumaná desde $5!
+    </h1>
+    <p class="text-white text-lg">Pizzería El Peñón 🍕</p>
+  </div>
+</section>
+
+<!-- MENÚ -->
+<section class="py-12 px-4 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-10 text-[#8B2E2E]">
+    Nuestro Menú
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <!-- CARD -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="pizza1.jpg" class="rounded-t-2xl">
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Pizza Margarita</h3>
+        <p class="text-sm text-gray-600 mb-2">Margarita con orégano fresco</p>
+        <p class="text-lg font-bold text-yellow-600 mb-3">$5</p>
+        <button class="w-full bg-[#8B2E2E] text-white py-2 rounded-xl">
+          Añadir al Pedido
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="pizza1.jpg" class="rounded-t-2xl">
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Pizza Pepperoni</h3>
+        <p class="text-sm text-gray-600 mb-2">Clásica con extra queso</p>
+        <p class="text-lg font-bold text-yellow-600 mb-3">$7</p>
+        <button class="w-full bg-[#8B2E2E] text-white py-2 rounded-xl">
+          Añadir al Pedido
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="pizza1.jpg" class="rounded-t-2xl">
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Pizza Hawaiana</h3>
+        <p class="text-sm text-gray-600 mb-2">Jamón + piña</p>
+        <p class="text-lg font-bold text-yellow-600 mb-3">$8</p>
+        <button class="w-full bg-[#8B2E2E] text-white py-2 rounded-xl">
+          Añadir al Pedido
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="pizza1.jpg" class="rounded-t-2xl">
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Pizza 4 Quesos</h3>
+        <p class="text-sm text-gray-600 mb-2">Mix especial de quesos</p>
+        <p class="text-lg font-bold text-yellow-600 mb-3">$9</p>
+        <button class="w-full bg-[#8B2E2E] text-white py-2 rounded-xl">
+          Añadir al Pedido
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="pizza1.jpg" class="rounded-t-2xl">
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Pizza BBQ</h3>
+        <p class="text-sm text-gray-600 mb-2">Pollo + salsa BBQ</p>
+        <p class="text-lg font-bold text-yellow-600 mb-3">$10</p>
+        <button class="w-full bg-[#8B2E2E] text-white py-2 rounded-xl">
+          Añadir al Pedido
+        </button>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="pizza1.jpg" class="rounded-t-2xl">
+      <div class="p-4">
+        <h3 class="font-bold text-xl">Pizza Especial</h3>
+        <p class="text-sm text-gray-600 mb-2">La casa 🔥</p>
+        <p class="text-lg font-bold text-yellow-600 mb-3">$12</p>
+        <button class="w-full bg-[#8B2E2E] text-white py-2 rounded-xl">
+          Añadir al Pedido
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MÉTODOS DE PAGO -->
+<section class="bg-white py-10 text-center">
+  <h2 class="text-2xl font-bold mb-4 text-[#8B2E2E]">
+    Métodos de Pago
+  </h2>
+
+  <div class="flex flex-wrap justify-center gap-6 mb-4">
+    <span class="bg-gray-100 px-4 py-2 rounded-lg">Binance</span>
+    <span class="bg-gray-100 px-4 py-2 rounded-lg">Zinli</span>
+    <span class="bg-gray-100 px-4 py-2 rounded-lg">Transferencia</span>
+    <span class="bg-gray-100 px-4 py-2 rounded-lg">Efectivo</span>
+  </div>
+
+  <p class="text-lg">
+    💱 Tasa del Día: <span class="font-bold text-yellow-600">Bs. 100 / $1</span>
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[#8B2E2E] text-white text-center p-6">
+  <h3 class="text-xl font-bold mb-2">Pizzería El Peñón</h3>
+  <p>📍 Cumaná, Venezuela</p>
+  <div class="mt-3 flex justify-center gap-4">
+    <a href="#" class="underline">Instagram</a>
+    <a href="#" class="underline">Facebook</a>
+  </div>
+</footer>
+
+<!-- BOTÓN WHATSAPP -->
+<a href="https://wa.me/584000000000?text=Hola%20Pizzería%20El%20Peñón,%20quiero%20armar%20un%20pedido..."
+   target="_blank"
+   class="fixed bottom-5 right-5 bg-green-500 p-4 rounded-full shadow-lg hover:scale-110 transition">
+
+  <!-- Icono simple -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.1 1.51 5.84L0 24l6.34-1.66A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12S18.63 0 12 0zm6.8 17.2c-.29.82-1.68 1.57-2.33 1.67-.6.1-1.37.15-2.21-.12-.51-.16-1.16-.38-2- .74-3.51-1.52-5.79-5.27-5.96-5.51-.17-.24-1.43-1.9-1.43-3.63s.9-2.59 1.22-2.95c.32-.36.7-.45.93-.45h.67c.21 0 .5-.08.78.6.29.7.99 2.43 1.08 2.6.09.17.15.38.03.62-.12.24-.18.39-.35.6-.17.2-.36.45-.52.6-.17.17-.34.35-.15.68.18.34.82 1.35 1.76 2.18 1.21 1.08 2.23 1.42 2.55 1.58.32.17.5.14.68-.08.18-.21.78-.91.99-1.22.21-.31.41-.26.68-.16.27.1 1.72.81 2.02.96.29.15.49.23.56.36.07.13.07.74-.22 1.56z"/>
+  </svg>
+
+</a>
+
+</body>
+</html>
